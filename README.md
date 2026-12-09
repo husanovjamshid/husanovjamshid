@@ -1,7 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jamshidbek%20Husanov&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Developer%20%E2%80%A2%20Django%20%7C%20React&descAlignY=58&descSize=18" alt="header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header" alt="header" />
 </p>
+
+<h1 align="center">Jamshidbek Husanov</h1>
+<p align="center"><b>Backend &amp; Full-Stack Developer</b> · Django · React</p>
 
 <p align="center">
   <a href="https://github.com/husanovjamshid">
@@ -61,36 +64,23 @@
 
 ## 📌 Featured repositories
 
-<p align="center">
-  <a href="https://github.com/husanovjamshid/latin-kiril-bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=husanovjamshid&repo=latin-kiril-bot&theme=tokyonight&hide_border=true" alt="latin-kiril-bot" />
-  </a>
-  <a href="https://github.com/husanovjamshid/Klean-site-Django-project-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=husanovjamshid&repo=Klean-site-Django-project-&theme=tokyonight&hide_border=true" alt="Klean-site-Django-project" />
-  </a>
-  <a href="https://github.com/husanovjamshid/Medium-EJS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=husanovjamshid&repo=Medium-EJS&theme=tokyonight&hide_border=true" alt="Medium-EJS" />
-  </a>
-  <a href="https://github.com/husanovjamshid/Portfolio-template">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=husanovjamshid&repo=Portfolio-template&theme=tokyonight&hide_border=true" alt="Portfolio-template" />
-  </a>
-</p>
+| Repo | Tavsif | Til |
+|---|---|---|
+| 🔤 [latin-kiril-bot](https://github.com/husanovjamshid/latin-kiril-bot) | O'zbek matnini lotin ↔ kirill alifbosiga o'giruvchi Telegram bot | Python |
+| 🧹 [Klean-site-Django-project-](https://github.com/husanovjamshid/Klean-site-Django-project-) | Django'da qurilgan Klean web-sayti | Django · SCSS |
+| 📝 [Medium-EJS](https://github.com/husanovjamshid/Medium-EJS) | Medium uslubidagi blog platformasi | Node.js · EJS |
+| 💼 [Portfolio-template](https://github.com/husanovjamshid/Portfolio-template) | Portfolio sayt shabloni | HTML · CSS |
 
 ---
 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=husanovjamshid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=husanovjamshid&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=husanovjamshid&theme=tokyonight&hide_border=true" alt="streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=husanovjamshid&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <img width="100%" src="https://ghchart.rshah.org/2ec4b6/husanovjamshid" alt="contribution chart" />
 </p>
 
 ---
@@ -98,7 +88,10 @@
 ## 📫 Contact
 
 <p align="center">
-  <a href="https://github.com/husanovjamshid"><img src="https://img.shields.io/badge/GitHub-husanovjamshid-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://t.me/jamshidbek_husanov"><img src="https://img.shields.io/badge/Telegram-jamshidbek__husanov-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.linkedin.com/in/jamshidbekhusanov"><img src="https://img.shields.io/badge/LinkedIn-jamshidbekhusanov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/jamshidbek.husanov"><img src="https://img.shields.io/badge/Instagram-jamshidbek.husanov-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://x.com/jamshidbek_h"><img src="https://img.shields.io/badge/X-jamshidbek__h-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
 <p align="center">
