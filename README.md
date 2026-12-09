@@ -26,8 +26,6 @@
 - 🎓 Hozir **universitet registrator platformasi** ustida ishlayapman (talabalar, GPA, kredit-modul, kontrakt qarzdorligi)
 - ⚛️ Frontend tomonda **React / Next.js** va **Ant Design** bilan ishlayman
 - 🤖 **Telegram botlar** yozishni yaxshi ko'raman
-- 📚 Tourism & hospitality management yo'nalishida ham o'qiyman
-- ⚡ Fun fact: kodni ikki kompyuterda yozaman — GitHub ikkalasini bog'lab turadi 😄
 
 ---
 
