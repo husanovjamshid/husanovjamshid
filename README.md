@@ -25,7 +25,7 @@
 - 🔭 **Backend developer** — Python va Django bilan web tizimlar quraman
 - 🎓 Hozir **universitet registrator platformasi** ustida ishlayapman (talabalar, GPA, kredit-modul, kontrakt qarzdorligi)
 - ⚛️ Frontend tomonda **React / Next.js** va **Ant Design** bilan ishlayman
-- 🤖 **Telegram botlar** yozishni yaxshi ko'raman
+
 
 ---
 
