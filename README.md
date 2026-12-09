@@ -31,8 +31,6 @@
 |---|---|---|
 | 🎓 University Registrar Platform | Student records, GPA, tuition debt management | Django · DRF · PostgreSQL |
 | 👥 HR Platform | Employee management system | Django · React |
-| 🔤 [latin-kiril-bot](https://github.com/husanovjamshid/latin-kiril-bot) | Telegram bot converting Uzbek Latin ↔ Cyrillic | Python |
-| 📝 [Medium-EJS](https://github.com/husanovjamshid/Medium-EJS) | Medium-style blog platform | Node.js · EJS |
 
 ### 📊 Stats
 
